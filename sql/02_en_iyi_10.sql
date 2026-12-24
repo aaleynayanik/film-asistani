@@ -1,3 +1,4 @@
-select title from filmler
-  where vote_average * vote_count > 500
+select title, vote_average, vote_count from filmler
+  where vote_count >= 500
+  order by vote_average desc
   limit 10;
