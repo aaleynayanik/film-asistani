@@ -1,6 +1,6 @@
 # Film keşif asistanı
 
-TMDB 5000 Movie Dataset ile 16 haftada adım adım büyüyen bir AI projesi. Her aşama aynı veriye yeni bir katman ekliyor ve bir öncekini aynı test setinde ölçerek geçmeye çalışıyor.
+TMDB 5000 Movie Dataset ile 19 haftada adım adım büyüyen bir AI projesi. Her aşama aynı veriye yeni bir katman ekliyor ve bir öncekini aynı test setinde ölçerek geçmeye çalışıyor.
 
 | Aşama | Haftalar | Katman | Durum |
 | --- | --- | --- | --- |
@@ -8,7 +8,8 @@ TMDB 5000 Movie Dataset ile 16 haftada adım adım büyüyen bir AI projesi. Her
 | Makine öğrenmesi | 2–4 | Puan tahmini, özetten tür tahmini (TF-IDF + Logistic Regression) | |
 | Derin öğrenme | 5–8 | PyTorch sinir ağıyla tür tahmini | |
 | Transformer ve arama | 9–12 | Embedding ile anlama göre film arama | |
-| RAG | 13–16 | Kaynak gösteren film önerisi | |
+| LLM ve RAG | 13–16 | LLM API'si ve JSON çıktı, kaynak gösteren film önerisi, FastAPI ve Docker | |
+| Agent, MCP ve cloud | 17–19 | Araç kullanan agent, MCP sunucusu, bulutta yayın ve otomatik değerlendirme | |
 
 ## Kurulum
 
