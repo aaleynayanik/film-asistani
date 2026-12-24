@@ -1,6 +1,9 @@
+"""Aşama 1: TMDB CSV'sini okuyup SQLite veritabanına yazar."""
 import json
 import sqlite3
+
 import pandas as pd
+
 
 def veritabani_olustur(csv_yolu="data/tmdb_5000_movies.csv", db_yolu="data/filmler.db"):
     df = pd.read_csv(csv_yolu)
@@ -22,6 +25,7 @@ def veritabani_olustur(csv_yolu="data/tmdb_5000_movies.csv", db_yolu="data/filml
 
     print(len(filmler), "film,", len(film_turleri), "film-tür satırı yazıldı.")
     print("Özeti boş film sayısı:", filmler["overview"].isna().sum())
+
 
 if __name__ == "__main__":
     veritabani_olustur()
