@@ -1,0 +1,13 @@
+# Veri ve modeller GitHub'a gitmez
+data/*.csv
+data/*.db
+models/*.joblib
+models/*.pt
+models/*.npy
+
+# Python ve ortam
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
