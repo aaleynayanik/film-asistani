@@ -26,6 +26,10 @@ def veritabani_olustur(csv_yolu="data/tmdb_5000_movies.csv", db_yolu="data/filml
     print(len(filmler), "film,", len(film_turleri), "film-tür satırı yazıldı.")
     print("Özeti boş film sayısı:", filmler["overview"].isna().sum())
 
-
+def sorgu_calistir(sql_dosyasi, db_yolu="data/filmler.db"):
+    with open(sql_dosyasi, encoding="utf-8") as f:
+        sorgu = f.read()
+    with sqlite3.connect(db_yolu) as con:
+        return pd.read_sql(sorgu, con)
 if __name__ == "__main__":
     veritabani_olustur()
