@@ -1,3 +1,4 @@
-select (sum(budget))/(count(budget)) as avg_budget, release_date from filmler
+select (sum(budget))/(count(budget)) as avg_budget, yil from filmler
   where budget != 0
-  group by release_date;
+  group by yil
+  order by yil;
