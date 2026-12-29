@@ -33,3 +33,6 @@ def sorgu_calistir(sql_dosyasi, db_yolu="data/filmler.db"):
         return pd.read_sql(sorgu, con)
 if __name__ == "__main__":
     veritabani_olustur()
+    print(sorgu_calistir("sql/01_tur_ozet.sql"))
+    print(sorgu_calistir("sql/02_en_iyi_10.sql"))
+    print(sorgu_calistir("sql/03_yillik_butce.sql"))

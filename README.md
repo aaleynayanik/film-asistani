@@ -21,6 +21,9 @@ pip install -r requirements.txt
 
 Veriyi [Kaggle'daki TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata) sayfasından indirip `data/` klasörüne koy. CSV dosyaları depoya eklenmez.
 
+Ardından veritabanını oluşturup sorguları çalıştır:
+python -m asistan.veri
+
 ## Sonuçlar
 
 Her aşamanın ölçümü buraya eklenecek.
